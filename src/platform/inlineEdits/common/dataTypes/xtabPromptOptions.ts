@@ -56,7 +56,7 @@ export const DEFAULT_OPTIONS: PromptOptions = {
 	promptingStrategy: undefined,
 	currentFile: {
 		maxTokens: 2000,
-		includeTags: true,
+		includeTags: false,
 		prioritizeAboveCursor: false,
 	},
 	pagedClipping: {
